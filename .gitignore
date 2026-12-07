@@ -4,3 +4,7 @@ __pycache__/
 dist/
 *.egg-info/
 .DS_Store
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
