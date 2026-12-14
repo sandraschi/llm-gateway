@@ -11,7 +11,7 @@ class DeepSeekAdapter(OpenAIAdapter):
     provider = "deepseek"
     base_url = "https://api.deepseek.com/v1"
     api_key_env = "DEEPSEEK_API_KEY"
-    _models = ["deepseek-chat", "deepseek-reasoner"]
+    _models = ["deepseek-flash"]
 
     def list_models(self) -> list[dict[str, Any]]:
         return [
